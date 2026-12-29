@@ -40,7 +40,7 @@ function footer(home){
  <dialog id="finder" aria-label="搜索文章"><form method="dialog" class="find-bar">${icon('search')}<input id="query" type="search" aria-label="关键词" placeholder="搜索标题、课程、标签或正文" autocomplete="off"><button type="submit" class="round" aria-label="关闭搜索">${icon('x')}</button></form>
  <div id="result-title" role="status"></div><div id="results"></div></dialog>
  <script src="${asset('lookup.js')}" defer></script>
- ${home?'<script src="'+asset('breeze.js')+'" defer></script>':''}
+ ${home?'<script src="'+asset('breeze.js')+'?v=2" defer></script>':''}
  <script src="${asset('site.js')}?v=2" defer></script>`;
 }
 export function render(route,active,title,desc,body,options={}){
@@ -63,7 +63,7 @@ ${missing?'<meta name="robots" content="noindex">':`<link rel="canonical" href="
 <link rel="icon" href="${asset('logo.svg')}" type="image/svg+xml">
 <script>try{let t=localStorage.getItem('lupi-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}catch(e){}</script>
 ${options.math?`<link rel="stylesheet" href="${asset('katex.css')}">`:''}
-<link rel="stylesheet" href="${asset('site.css')}">
+<link rel="stylesheet" href="${asset('site.css')}${home?'?v=3':''}">
 </head><body class="${home?'home':'inside'}${options.post?' reading':''}" data-root="${root}">${header(active,home)}${home?hero():''}
 <main id="main" class="wrap">${content}</main>
 ${footer(home)}
