@@ -134,6 +134,7 @@ function draw(now){
  frame=requestAnimationFrame(draw);
  if(now-last<32)return;
  const dt=Math.min(.08,(now-last)/1000);last=now;seconds+=dt;
+ window.drawBreeze?.(seconds,dt);
  ctx.clearRect(0,0,w,h);
  const count=Math.min(flakes.length,Math.max(17,Math.round(w/28)));
  for(let i=0;i<count;i++){

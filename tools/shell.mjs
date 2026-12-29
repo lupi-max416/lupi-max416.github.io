@@ -34,12 +34,14 @@ function hero(){
  <a href="#main" class="down" aria-label="向下阅读">${icon('chevron-down')}</a>
  <div class="media-buttons">${round('motion','暂停背景动效','pause','play')}${round('focus','欣赏壁纸','maximize','minimize')}</div></section>`;
 }
-function footer(){
+function footer(home){
  return `<footer><div class="wrap"><div>© 2025–${new Date().getFullYear()} ${site.author} <span>·</span> <a href="${link('about/')}#credits">插画与署名</a></div><div>${github}${rss()}</div></div></footer>
  <a class="round" id="totop" href="#top" aria-label="回到顶部">${icon('arrow-up')}</a>
  <dialog id="finder" aria-label="搜索文章"><form method="dialog" class="find-bar">${icon('search')}<input id="query" type="search" aria-label="关键词" placeholder="搜索标题、课程、标签或正文" autocomplete="off"><button type="submit" class="round" aria-label="关闭搜索">${icon('x')}</button></form>
  <div id="result-title" role="status"></div><div id="results"></div></dialog>
- <script src="${asset('lookup.js')}" defer></script><script src="${asset('site.js')}" defer></script>`;
+ <script src="${asset('lookup.js')}" defer></script>
+ ${home?'<script src="'+asset('breeze.js')+'" defer></script>':''}
+ <script src="${asset('site.js')}?v=2" defer></script>`;
 }
 export function render(route,active,title,desc,body,options={}){
  const home=route==='',missing=route==='404.html';
@@ -64,7 +66,7 @@ ${options.math?`<link rel="stylesheet" href="${asset('katex.css')}">`:''}
 <link rel="stylesheet" href="${asset('site.css')}">
 </head><body class="${home?'home':'inside'}${options.post?' reading':''}" data-root="${root}">${header(active,home)}${home?hero():''}
 <main id="main" class="wrap">${content}</main>
-${footer()}
+${footer(home)}
 </body></html>`;
  save(missing?route:route+'index.html',html.replace(/^ +$/gm,''));
 }

@@ -33,7 +33,7 @@ function archive(route,subset,title='文章归档'){
 archive('archives/',posts);
 for(const year of uniq(posts.map(p=>p.date.slice(0,4))))archive('archives/'+year+'/',posts.filter(p=>p.date.startsWith(year)),year+' 年');
 for(const m of uniq(posts.map(p=>p.date.slice(0,7))))archive('archives/'+m.replace('-','/')+'/',posts.filter(p=>p.date.startsWith(m)),m.replace('-',' 年 ')+' 月');
-render('about/','about/','关于','关于 Lupi space 和这里的课程笔记。',()=>`<div class="about narrow"><section class="about-top"><img src="${asset('window.webp')}" alt=""><div>${avatar()}<h1>你好，我是 Lupi</h1></div></section>
+render('about/','about/','关于','关于 '+site.name+' 和这里的课程笔记。',()=>`<div class="about narrow"><section class="about-top"><img src="${asset('window.webp')}" alt=""><div>${avatar()}<h1>你好，我是 ${site.author}</h1></div></section>
  <section class="about-info"><p>这里是我的个人博客。数学笔记会从一个具体例子开始，再一步步写出推导。计算机笔记里有可以直接运行的代码，也会记录容易忽略的边界情况。</p>
  <p>可以从<a href="${link('courses/')}">课程目录</a>按顺序读，也可以在<a href="${link('archives/')}">归档</a>里找以前的随笔。</p>
  <div class="social">${github}${rss()}</div>
@@ -48,7 +48,7 @@ for(const p of posts)render(p.url,p.c.journal?'archives/':'courses/',p.title,p.s
  <article class="entry">
  ${back(p.c.journal?'archives/':'courses/'+p.course+'/',p.c.journal?'文章归档':p.c.label)}
  <h1>${esc(p.title)}</h1>
- <div class="byline">${avatar()}${p.sample?'示例笔记':'Lupi'}<time datetime="${p.date}">${p.date}</time><span>${p.minutes} 分钟阅读</span></div>
+ <div class="byline">${avatar()}${p.sample?'示例笔记':site.author}<time datetime="${p.date}">${p.date}</time><span>${p.minutes} 分钟阅读</span></div>
  ${toc?`<details class="inline-toc"><summary>本篇目录</summary>${toc}</details>`:''}
  <div class="prose">${p.html}</div>${tags(p)}
  <nav class="post-nav">${next(all[n-1],'← 上一节')}${next(all[n+1],'下一节 →')}</nav>

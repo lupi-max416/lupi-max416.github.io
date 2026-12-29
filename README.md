@@ -1,4 +1,4 @@
-# Lupi space
+# lumas
 
 [博客首页](https://lupi-max416.github.io/) · [课程](https://lupi-max416.github.io/courses/) · [归档](https://lupi-max416.github.io/archives/) · [订阅](https://lupi-max416.github.io/atom.xml)
 
@@ -63,6 +63,7 @@ git push origin main
 
 ## 首页与阅读
 
-- 窗台时钟使用访客设备的本地时间。窗外光线、灯光、微粒可以暂停，右下角可进入壁纸模式，Esc 返回。
+- 窗台时钟使用访客设备的本地时间。头发、窗外光线、灯光、微粒可以暂停，右下角可进入壁纸模式，Esc 返回。
+- 发丝动画由 `assets/breeze.js` 驱动，分区与关节位置对应 1635 × 962 的现有插画。若换图，请同步调整坐标或停用该脚本。直接双击源码内的首页时，浏览器可能限制读取本地纹理，使用本地预览服务器可以查看完整动效。
 - Ctrl+K 或 ⌘K 打开本地全文搜索。文章支持 KaTeX、代码高亮、复制、目录和上一篇、下一篇导航。
 - 头像和背景来源见[关于页](https://lupi-max416.github.io/about/#credits)，站点字体与图标许可见 [assets/licenses.txt](assets/licenses.txt)。插画版权归各自权利人所有。

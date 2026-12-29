@@ -1,6 +1,6 @@
 // 课程和站点资料的唯一配置。新增课程后，在 content/ 添加同名 course 的 Markdown。
 export const site = {
-  name: 'Lupi space', author: 'Lupi', url: 'https://lupi-max416.github.io',
+  name: 'lumas', author: 'lumas', url: 'https://lupi-max416.github.io',
   github: 'https://github.com/lupi-max416',
   intro: '写下数学与计算机里的所学、所想。',
   courses: {

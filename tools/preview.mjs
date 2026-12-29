@@ -19,4 +19,4 @@ http.createServer(async(req,res)=>{
  }catch{
   res.writeHead(404,{'Content-Type':types['.html']});res.end(await readFile(path.join(root,'404.html')));
  }
-}).listen(port,'127.0.0.1',()=>console.log('Lupi space  http://127.0.0.1:'+port+'/'));
+}).listen(port,'127.0.0.1',()=>console.log('lumas  http://127.0.0.1:'+port+'/'));
