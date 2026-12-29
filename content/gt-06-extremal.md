@@ -1,6 +1,6 @@
 ---
 title: 第 6 讲 · Turán 定理的三种证明与禁长路问题
-slug: gt-extremal
+slug: gt-06-extremal
 course: graph-theory
 order: 6
 date: '2026-12-29'
@@ -12,7 +12,7 @@ tags: [图论, Turán 定理, 最长路, 极值图论]
 
 十个人打单打比赛，每对选手最多交手一次。若禁止三人两两交过手，[第 4 讲](../gt-planar/index.html)用 Mantel 定理算出最多 25 场。把限制放松一点，只要求没有四个人彼此都交过手，能排多少场？
 
-![五对五的分组给出 25 场比赛。](../../assets/art/gt-extremal.svg)
+![五对五的分组给出 25 场比赛。](../../assets/art/gt-06-extremal.svg)
 
 上图是禁止三人两两交手时的安排。现在改分成三组，仍然只安排组间比赛。任取四人，必有两人在同一组，这两人没交过手。把三组人数取成 $4,3,3$，就能安排 $4\times3+4\times3+3\times3=33$ 场。
 

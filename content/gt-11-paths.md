@@ -1,6 +1,6 @@
 ---
 title: 第 11 讲 · 从 Hamilton 圈到 Euler 回路与 Brooks 定理
-slug: gt-paths
+slug: gt-11-paths
 course: graph-theory
 order: 11
 date: '2026-12-29'
@@ -12,7 +12,7 @@ tags: [图论, Hamilton 圈, Euler 回路, Brooks 定理]
 
 沿 $1,2,3,4,5,6$ 能依次经过六站。另有四条双向线路，分别连接 $1$ 和 $4$、$1$ 和 $5$、$2$ 和 $6$、$3$ 和 $6$。没有从 $6$ 回到 $1$ 的直达车。能否从 $1$ 出发，经过其余各站恰好一次，再回到 $1$？
 
-![沿 1、2、3、6、5、4 回到 1，虚线为未用的线路](../../assets/art/gt-paths.svg)
+![沿 1、2、3、6、5、4 回到 1，虚线为未用的线路](../../assets/art/gt-11-paths.svg)
 
 试着断开 $3$ 和 $4$ 之间的线路。前半段照走，后半段从 $6$ 开始倒着走。
 
@@ -37,7 +37,7 @@ $$
 
 每个邻居对应一个标记。只要 $d(v_1)+d(v_n)\ge n$，标记就比空隙多，必有某个 $i\in A\cap B$。走到 $v_i$，跳到 $v_n$，倒走至 $v_{i+1}$，最后接回 $v_1$，就得到了 Hamilton 圈。
 
-这补完了[上讲](../gt-matching/index.html)的 **Dirac 定理**。最小度至少为 $n/2$ 时，[第 6 讲的最长路引理](../gt-extremal/index.html)已保证有一条 Hamilton 路，端点度数和又至少为 $n$，恰好可以闭圈。
+这补完了[上讲](../gt-matching/index.html)的 **Dirac 定理**。最小度至少为 $n/2$ 时，[第 6 讲的最长路引理](../gt-06-extremal/index.html)已保证有一条 Hamilton 路，端点度数和又至少为 $n$，恰好可以闭圈。
 
 **Ore 定理**进一步放宽了条件，只要求每对不相邻的点 $u,v$ 满足 $d(u)+d(v)\ge n$。下面的度序列证明也能解释这个推广。
 

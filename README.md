@@ -2,7 +2,7 @@
 
 [博客首页](https://lupi-max416.github.io/) · [课程](https://lupi-max416.github.io/courses/) · [归档](https://lupi-max416.github.io/archives/) · [订阅](https://lupi-max416.github.io/atom.xml)
 
-[图与网络](https://lupi-max416.github.io/courses/graph-theory/) 按课堂顺序分为 15 讲。讲义在 `content/gt-*.md`，课程标识为 `graph-theory`，`order` 是讲次。每讲配图放在 `assets/art/`，文件名与 `slug` 一致。原有七篇的链接沿用到对应讲次，跨讲内容在正文互相引用。
+[图与网络](https://lupi-max416.github.io/courses/graph-theory/) 按课堂顺序分为 15 讲。讲义在 `content/gt-*.md`，课程标识为 `graph-theory`，`order` 是讲次。每讲配图放在 `assets/art/`，文件名与 `slug` 一致。跨讲内容在正文互相引用。
 
 [初等数论](https://lupi-max416.github.io/courses/number-theory/) 按实际授课分为 14 讲。正文在 `content/nt-*.md`，课程标识为 `number-theory`。第 12 讲引入 Pell 方程，第 13 讲续讲连分数与类数公式，第 14 讲是椭圆曲线专题。
 
