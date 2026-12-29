@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" fill="none">
+  <title>曲线 y² + y = x³ − x² 上的点 P 有五阶，反复加 P 在五个点之间循环</title>
+  <defs>
+    <linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#eafff8"/><stop offset="1" stop-color="#bceadf"/></linearGradient>
+    <linearGradient id="glow" x2=".45" y2="1"><stop stop-color="#2db9b7"/><stop offset="1" stop-color="#0c737c"/></linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.15" fill="#2db9b7" opacity=".23"/></pattern>
+    <path id="star" d="M0-9Q1-1 9 0Q1 1 0 9Q-1 1-9 0Q-1-1 0-9" fill="#2db9b7"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h400v260H0z"/><path fill="url(#dots)" d="M0 0h400v260H0z"/>
+  <g opacity=".65"><use href="#star" x="51" y="60"/><use href="#star" x="364" y="153"/><use href="#star" x="77" y="211"/><use href="#star" x="305" y="34"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M200 43L305 111L265 213L135 213L95 111L200 43" stroke="#0c737c" stroke-width="2.5" fill="#ffffff5c"/>
+  <path d="M247.26401968990953 79.56603004509779L256.69677811114127 79.71791344340576L252.69984657672106 71.1724738228153" stroke="#0c737c" stroke-width="2.6" fill="none"/>
+  <circle cx="200" cy="45" r="19" fill="#0c737c" stroke="#0c737c" stroke-width="1"/>
+  <circle cx="200" cy="43" r="18" fill="#ffbc68" stroke="#fff" stroke-width="2.3"/>
+  <text x="200" y="48.44" fill="#213050" font-size="16" font-weight="700">O</text>
+  <path d="M281.44039659402006 157.3816427604465L283.1745623559077 166.6548659924353L290.75012857889067 161.0325180486311" stroke="#0c737c" stroke-width="2.6" fill="none"/>
+  <circle cx="305" cy="113" r="19" fill="#0c737c" stroke="#0c737c" stroke-width="1"/>
+  <circle cx="305" cy="111" r="18" fill="url(#glow)" stroke="#fff" stroke-width="2.3"/>
+  <text x="305" y="116.44" fill="#fff" font-size="16" font-weight="700">P</text>
+  <path d="M203 208L195 213L203 218" stroke="#0c737c" stroke-width="2.6" fill="none"/>
+  <circle cx="265" cy="215" r="19" fill="#0c737c" stroke="#0c737c" stroke-width="1"/>
+  <circle cx="265" cy="213" r="18" fill="url(#glow)" stroke="#fff" stroke-width="2.3"/>
+  <text x="265" y="218.44" fill="#fff" font-size="16" font-weight="700">2P</text>
+  <path d="M120.7501285788907 162.9674819513689L113.17456235590772 157.3451340075647L111.44039659402006 166.6183572395535" stroke="#0c737c" stroke-width="2.6" fill="none"/>
+  <circle cx="135" cy="215" r="19" fill="#0c737c" stroke="#0c737c" stroke-width="1"/>
+  <circle cx="135" cy="213" r="18" fill="url(#glow)" stroke="#fff" stroke-width="2.3"/>
+  <text x="135" y="218.44" fill="#fff" font-size="16" font-weight="700">3P</text>
+  <path d="M147.69984657672103 82.8275261771847L151.69677811114124 74.28208655659424L142.2640196899095 74.43396995490221" stroke="#0c737c" stroke-width="2.6" fill="none"/>
+  <circle cx="95" cy="113" r="19" fill="#0c737c" stroke="#0c737c" stroke-width="1"/>
+  <circle cx="95" cy="111" r="18" fill="url(#glow)" stroke="#fff" stroke-width="2.3"/>
+  <text x="95" y="116.44" fill="#fff" font-size="16" font-weight="700">4P</text>
+  <text x="342" y="87.76" fill="#0c737c" font-size="14" font-weight="700">(0, 0)</text>
+  <text x="313" y="230.76" fill="#0c737c" font-size="14" font-weight="700">(1, −1)</text>
+  <text x="83" y="230.76" fill="#0c737c" font-size="14" font-weight="700">(1, 0)</text>
+  <text x="57" y="87.76" fill="#0c737c" font-size="14" font-weight="700">(0, −1)</text>
+  <text x="200" y="140.82" fill="#213050" font-size="23" font-weight="700">5P = O</text>
+  </g>
+</svg>

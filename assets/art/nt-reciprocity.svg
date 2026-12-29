@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" fill="none">
+  <title>格点长方形中间的斜带内有六点，带外的点关于中心成对</title>
+  <defs>
+    <linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#eafbff"/><stop offset="1" stop-color="#cbdffd"/></linearGradient>
+    <linearGradient id="glow" x2=".45" y2="1"><stop stop-color="#629ced"/><stop offset="1" stop-color="#285ca4"/></linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.15" fill="#629ced" opacity=".23"/></pattern>
+    <path id="star" d="M0-9Q1-1 9 0Q1 1 0 9Q-1 1-9 0Q-1-1 0-9" fill="#629ced"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h400v260H0z"/><path fill="url(#dots)" d="M0 0h400v260H0z"/>
+  <g opacity=".65"><use href="#star" x="51" y="60"/><use href="#star" x="364" y="153"/><use href="#star" x="77" y="211"/><use href="#star" x="305" y="34"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="112.5" y="34.5" width="175" height="174" rx="2" fill="#ffffff99" stroke="#629ced" stroke-width="1.5"/>
+  <path d="M130,208.5L130,34.5" stroke="#629ced" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <path d="M165,208.5L165,34.5" stroke="#629ced" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <path d="M200,208.5L200,34.5" stroke="#629ced" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <path d="M235,208.5L235,34.5" stroke="#629ced" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <path d="M270,208.5L270,34.5" stroke="#629ced" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <path d="M112.5,194L287.5,194" stroke="#629ced" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <path d="M112.5,165L287.5,165" stroke="#629ced" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <path d="M112.5,136L287.5,136" stroke="#629ced" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <path d="M112.5,107L287.5,107" stroke="#629ced" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <path d="M112.5,78L287.5,78" stroke="#629ced" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <path d="M112.5,49L287.5,49" stroke="#629ced" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+  <path d="M95 208.5L127.31 208.5L305 34.5L272.69 34.5L95 208.5" stroke="#629ced" stroke-width="0.5" fill="#fff2ce"/>
+  <path d="M95,208.5L272.69,34.5" stroke="#da8f22" stroke-width="1.5" fill="none"/>
+  <path d="M127.31,208.5L305,34.5" stroke="#da8f22" stroke-width="1.5" fill="none"/>
+  <path d="M109.81,208.5L287.5,34.5" stroke="#285ca4" stroke-width="1.3" fill="none" stroke-dasharray="4 5"/>
+  <path d="M130,78L270,165" stroke="#13ad9e" stroke-width="1.8" fill="none" stroke-dasharray="4 5"/>
+  <text x="130" y="231.76" fill="#285ca4" font-size="14" font-weight="700">1</text>
+  <circle cx="130" cy="194" r="6" fill="#f9ab4c" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="130" cy="165" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="130" cy="136" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="130" cy="107" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="130" cy="78" r="7" fill="#13ad9e" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="130" cy="49" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <text x="165" y="231.76" fill="#285ca4" font-size="14" font-weight="700">2</text>
+  <circle cx="165" cy="194" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="165" cy="165" r="6" fill="#f9ab4c" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="165" cy="136" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="165" cy="107" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="165" cy="78" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="165" cy="49" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <text x="200" y="231.76" fill="#285ca4" font-size="14" font-weight="700">3</text>
+  <circle cx="200" cy="194" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="200" cy="165" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="200" cy="136" r="6" fill="#f9ab4c" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="200" cy="107" r="6" fill="#f9ab4c" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="200" cy="78" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="200" cy="49" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <text x="235" y="231.76" fill="#285ca4" font-size="14" font-weight="700">4</text>
+  <circle cx="235" cy="194" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="235" cy="165" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="235" cy="136" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="235" cy="107" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="235" cy="78" r="6" fill="#f9ab4c" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="235" cy="49" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <text x="270" y="231.76" fill="#285ca4" font-size="14" font-weight="700">5</text>
+  <circle cx="270" cy="194" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="270" cy="165" r="7" fill="#13ad9e" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="270" cy="136" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="270" cy="107" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="270" cy="78" r="6" fill="#285ca4" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="270" cy="49" r="6" fill="#f9ab4c" stroke="#fff" stroke-width="1.6"/>
+  <text x="93" y="198.76" fill="#285ca4" font-size="14" font-weight="700">1</text>
+  <text x="93" y="169.76" fill="#285ca4" font-size="14" font-weight="700">2</text>
+  <text x="93" y="140.76" fill="#285ca4" font-size="14" font-weight="700">3</text>
+  <text x="93" y="111.76" fill="#285ca4" font-size="14" font-weight="700">4</text>
+  <text x="93" y="82.76" fill="#285ca4" font-size="14" font-weight="700">5</text>
+  <text x="93" y="53.76" fill="#285ca4" font-size="14" font-weight="700">6</text>
+  <text x="92" y="25.76" fill="#285ca4" font-size="14" font-weight="700">y</text>
+  <text x="301" y="231.76" fill="#285ca4" font-size="14" font-weight="700">x</text>
+  <circle cx="200" cy="121.5" r="4" fill="#fff" stroke="#13ad9e" stroke-width="2.3"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" fill="none">
+  <title>平方因子分组，六个有序因子对按公因数拆成四对和两对</title>
+  <defs>
+    <linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#fff5f3"/><stop offset="1" stop-color="#f2d5ff"/></linearGradient>
+    <linearGradient id="glow" x2=".45" y2="1"><stop stop-color="#c076d0"/><stop offset="1" stop-color="#934388"/></linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.15" fill="#c076d0" opacity=".23"/></pattern>
+    <path id="star" d="M0-9Q1-1 9 0Q1 1 0 9Q-1 1-9 0Q-1-1 0-9" fill="#c076d0"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h400v260H0z"/><path fill="url(#dots)" d="M0 0h400v260H0z"/>
+  <g opacity=".65"><use href="#star" x="51" y="60"/><use href="#star" x="364" y="153"/><use href="#star" x="77" y="211"/><use href="#star" x="305" y="34"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="75" y="42" width="70" height="64" rx="15" fill="url(#glow)" stroke="#934388" stroke-width="2"/>
+  <text x="110" y="79.78" fill="#fff" font-size="17" font-weight="700">(1, 12)</text>
+  <rect x="165" y="42" width="70" height="64" rx="15" fill="url(#glow)" stroke="#934388" stroke-width="2"/>
+  <text x="200" y="79.78" fill="#fff" font-size="17" font-weight="700">(3, 4)</text>
+  <rect x="255" y="42" width="70" height="64" rx="15" fill="#fff3d9" stroke="#ff9877" stroke-width="2"/>
+  <text x="290" y="79.78" fill="#934388" font-size="17" font-weight="700">(6, 2)</text>
+  <rect x="75" y="127" width="70" height="64" rx="15" fill="url(#glow)" stroke="#934388" stroke-width="2"/>
+  <text x="110" y="164.78" fill="#fff" font-size="17" font-weight="700">(12, 1)</text>
+  <rect x="165" y="127" width="70" height="64" rx="15" fill="url(#glow)" stroke="#934388" stroke-width="2"/>
+  <text x="200" y="164.78" fill="#fff" font-size="17" font-weight="700">(4, 3)</text>
+  <rect x="255" y="127" width="70" height="64" rx="15" fill="#fff3d9" stroke="#ff9877" stroke-width="2"/>
+  <text x="290" y="164.78" fill="#934388" font-size="17" font-weight="700">(2, 6)</text>
+  <text x="198" y="229.48" fill="#934388" font-size="22" font-weight="700">6 = 4 + 2</text>
+  </g>
+</svg>

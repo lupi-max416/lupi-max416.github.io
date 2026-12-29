@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" fill="none">
+  <title>平方模 27 余 9 的根，模 9 的 0 消失，3 与 6 各有三个提升</title>
+  <defs>
+    <linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#f7f2ff"/><stop offset="1" stop-color="#dacaff"/></linearGradient>
+    <linearGradient id="glow" x2=".45" y2="1"><stop stop-color="#9575ed"/><stop offset="1" stop-color="#6341bf"/></linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.15" fill="#9575ed" opacity=".23"/></pattern>
+    <path id="star" d="M0-9Q1-1 9 0Q1 1 0 9Q-1 1-9 0Q-1-1 0-9" fill="#9575ed"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h400v260H0z"/><path fill="url(#dots)" d="M0 0h400v260H0z"/>
+  <g opacity=".65"><use href="#star" x="51" y="60"/><use href="#star" x="364" y="153"/><use href="#star" x="77" y="211"/><use href="#star" x="305" y="34"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M200,40L88,124" stroke="#9575ed" stroke-width="2.7" fill="none"/>
+  <path d="M200,40L177,124" stroke="#9575ed" stroke-width="2.7" fill="none"/>
+  <path d="M200,40L309,124" stroke="#9575ed" stroke-width="2.7" fill="none"/>
+  <path d="M88,124L71,211" stroke="#9575ed" stroke-width="2" fill="none" stroke-dasharray="4 5"/>
+  <path d="M177,124L116,211" stroke="#6341bf" stroke-width="2.2" fill="none"/>
+  <path d="M177,124L163,211" stroke="#6341bf" stroke-width="2.2" fill="none"/>
+  <path d="M177,124L210,211" stroke="#6341bf" stroke-width="2.2" fill="none"/>
+  <path d="M309,124L257,211" stroke="#6341bf" stroke-width="2.2" fill="none"/>
+  <path d="M309,124L304,211" stroke="#6341bf" stroke-width="2.2" fill="none"/>
+  <path d="M309,124L351,211" stroke="#6341bf" stroke-width="2.2" fill="none"/>
+  <circle cx="200" cy="42" r="19" fill="#6341bf" stroke="#6341bf" stroke-width="1"/>
+  <circle cx="200" cy="40" r="18" fill="url(#glow)" stroke="#fff" stroke-width="2.3"/>
+  <text x="200" y="45.44" fill="#fff" font-size="16" font-weight="700">0</text>
+  <circle cx="88" cy="126" r="19" fill="#6341bf" stroke="#6341bf" stroke-width="1"/>
+  <circle cx="88" cy="124" r="18" fill="#ede2ff" stroke="#fff" stroke-width="2.3"/>
+  <text x="88" y="129.44" fill="#6341bf" font-size="16" font-weight="700">0</text>
+  <circle cx="177" cy="126" r="19" fill="#6341bf" stroke="#6341bf" stroke-width="1"/>
+  <circle cx="177" cy="124" r="18" fill="url(#glow)" stroke="#fff" stroke-width="2.3"/>
+  <text x="177" y="129.44" fill="#fff" font-size="16" font-weight="700">3</text>
+  <circle cx="309" cy="126" r="19" fill="#6341bf" stroke="#6341bf" stroke-width="1"/>
+  <circle cx="309" cy="124" r="18" fill="url(#glow)" stroke="#fff" stroke-width="2.3"/>
+  <text x="309" y="129.44" fill="#fff" font-size="16" font-weight="700">6</text>
+  <text x="71" y="221.2" fill="#b64162" font-size="30" font-weight="700">×</text>
+  <circle cx="116" cy="213" r="17" fill="#6341bf" stroke="#6341bf" stroke-width="1"/>
+  <circle cx="116" cy="211" r="16" fill="#fff" stroke="#fff" stroke-width="2.3"/>
+  <text x="116" y="216.1" fill="#213050" font-size="15" font-weight="700">3</text>
+  <circle cx="163" cy="213" r="17" fill="#6341bf" stroke="#6341bf" stroke-width="1"/>
+  <circle cx="163" cy="211" r="16" fill="#fff" stroke="#fff" stroke-width="2.3"/>
+  <text x="163" y="216.1" fill="#213050" font-size="15" font-weight="700">12</text>
+  <circle cx="210" cy="213" r="17" fill="#6341bf" stroke="#6341bf" stroke-width="1"/>
+  <circle cx="210" cy="211" r="16" fill="#fff" stroke="#fff" stroke-width="2.3"/>
+  <text x="210" y="216.1" fill="#213050" font-size="15" font-weight="700">21</text>
+  <circle cx="257" cy="213" r="17" fill="#6341bf" stroke="#6341bf" stroke-width="1"/>
+  <circle cx="257" cy="211" r="16" fill="#ffa955" stroke="#fff" stroke-width="2.3"/>
+  <text x="257" y="216.1" fill="#213050" font-size="15" font-weight="700">6</text>
+  <circle cx="304" cy="213" r="17" fill="#6341bf" stroke="#6341bf" stroke-width="1"/>
+  <circle cx="304" cy="211" r="16" fill="#ffa955" stroke="#fff" stroke-width="2.3"/>
+  <text x="304" y="216.1" fill="#213050" font-size="15" font-weight="700">15</text>
+  <circle cx="351" cy="213" r="17" fill="#6341bf" stroke="#6341bf" stroke-width="1"/>
+  <circle cx="351" cy="211" r="16" fill="#ffa955" stroke="#fff" stroke-width="2.3"/>
+  <text x="351" y="216.1" fill="#213050" font-size="15" font-weight="700">24</text>
+  </g>
+</svg>

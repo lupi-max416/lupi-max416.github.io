@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" fill="none">
+  <title>长 252、宽 105 的长方形被逐次切成正方形</title>
+  <defs>
+    <linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#f7f2ff"/><stop offset="1" stop-color="#dacaff"/></linearGradient>
+    <linearGradient id="glow" x2=".45" y2="1"><stop stop-color="#9575ed"/><stop offset="1" stop-color="#6341bf"/></linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.15" fill="#9575ed" opacity=".23"/></pattern>
+    <path id="star" d="M0-9Q1-1 9 0Q1 1 0 9Q-1 1-9 0Q-1-1 0-9" fill="#9575ed"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h400v260H0z"/><path fill="url(#dots)" d="M0 0h400v260H0z"/>
+  <g opacity=".65"><use href="#star" x="51" y="60"/><use href="#star" x="364" y="153"/><use href="#star" x="77" y="211"/><use href="#star" x="305" y="34"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="62" y="73" width="276" height="115" rx="0" fill="#fff" stroke="#fff" stroke-width="10"/>
+  <rect x="62" y="73" width="115" height="115" rx="0" fill="url(#glow)" stroke="#6341bf" stroke-width="1.4"/>
+  <rect x="177" y="73" width="115" height="115" rx="0" fill="url(#glow)" stroke="#6341bf" stroke-width="1.4"/>
+  <rect x="292" y="73" width="46" height="46" rx="0" fill="#55c3cc" stroke="#6341bf" stroke-width="1.4"/>
+  <rect x="292" y="119" width="46" height="46" rx="0" fill="#55c3cc" stroke="#6341bf" stroke-width="1.4"/>
+  <rect x="292" y="165" width="23" height="23" rx="0" fill="#ffa955" stroke="#6341bf" stroke-width="1.4"/>
+  <rect x="315" y="165" width="23" height="23" rx="0" fill="#ffa955" stroke="#6341bf" stroke-width="1.4"/>
+  <path d="M85,74L85,187" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <path d="M108,74L108,187" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <path d="M131,74L131,187" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <path d="M154,74L154,187" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <path d="M200,74L200,187" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <path d="M223,74L223,187" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <path d="M246,74L246,187" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <path d="M269,74L269,187" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <path d="M315,74L315,187" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <path d="M63,96L337,96" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <path d="M63,119L337,119" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <path d="M63,142L337,142" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <path d="M63,165L337,165" stroke="#ffffff66" stroke-width="0.9" fill="none"/>
+  <text x="119.5" y="139" fill="#fff" font-size="25" font-weight="700">105</text>
+  <text x="234.5" y="139" fill="#fff" font-size="25" font-weight="700">105</text>
+  <text x="315" y="102.12" fill="#213050" font-size="18" font-weight="700">42</text>
+  <text x="315" y="148.12" fill="#213050" font-size="18" font-weight="700">42</text>
+  <text x="303.5" y="180.58" fill="#213050" font-size="12" font-weight="700">21</text>
+  <text x="326.5" y="180.58" fill="#213050" font-size="12" font-weight="700">21</text>
+  <path d="M62 57v-8h276v8" stroke="#6341bf" stroke-width="1.8" fill="none"/>
+  <rect x="172" y="33" width="56" height="29" rx="11" fill="#f7f2ff" stroke="#f7f2ff" stroke-width="0"/>
+  <text x="200" y="54.14" fill="#6341bf" font-size="21" font-weight="700">252</text>
+  <text x="200" y="221.78" fill="#6341bf" font-size="17" font-weight="700">252 = 2 × 105 + 42</text>
+  </g>
+</svg>

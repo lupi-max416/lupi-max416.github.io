@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" fill="none">
+  <title>从 1 到 49 的筛表，深色圆点标出素数</title>
+  <defs>
+    <linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#eafbff"/><stop offset="1" stop-color="#cbdffd"/></linearGradient>
+    <linearGradient id="glow" x2=".45" y2="1"><stop stop-color="#629ced"/><stop offset="1" stop-color="#285ca4"/></linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.15" fill="#629ced" opacity=".23"/></pattern>
+    <path id="star" d="M0-9Q1-1 9 0Q1 1 0 9Q-1 1-9 0Q-1-1 0-9" fill="#629ced"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h400v260H0z"/><path fill="url(#dots)" d="M0 0h400v260H0z"/>
+  <g opacity=".65"><use href="#star" x="51" y="60"/><use href="#star" x="364" y="153"/><use href="#star" x="77" y="211"/><use href="#star" x="305" y="34"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="84" y="17" width="232" height="226" rx="18" fill="#fff" stroke="#629ced" stroke-width="1.6"/>
+  <text x="110" y="44.93" fill="#8497b3" font-size="14.5" font-weight="500">1</text>
+  <circle cx="140" cy="40" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="140" y="44.93" fill="#fff" font-size="14.5" font-weight="700">2</text>
+  <circle cx="170" cy="40" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="170" y="44.93" fill="#fff" font-size="14.5" font-weight="700">3</text>
+  <text x="200" y="44.93" fill="#8497b3" font-size="14.5" font-weight="500">4</text>
+  <path d="M191,46L209,34" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="230" cy="40" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="230" y="44.93" fill="#fff" font-size="14.5" font-weight="700">5</text>
+  <text x="260" y="44.93" fill="#8497b3" font-size="14.5" font-weight="500">6</text>
+  <path d="M251,46L269,34" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="290" cy="40" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="290" y="44.93" fill="#fff" font-size="14.5" font-weight="700">7</text>
+  <text x="110" y="74.93" fill="#8497b3" font-size="14.5" font-weight="500">8</text>
+  <path d="M101,76L119,64" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="140" y="74.93" fill="#8497b3" font-size="14.5" font-weight="500">9</text>
+  <path d="M131,76L149,64" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="170" y="74.93" fill="#8497b3" font-size="14.5" font-weight="500">10</text>
+  <path d="M161,76L179,64" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="200" cy="70" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="200" y="74.93" fill="#fff" font-size="14.5" font-weight="700">11</text>
+  <text x="230" y="74.93" fill="#8497b3" font-size="14.5" font-weight="500">12</text>
+  <path d="M221,76L239,64" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="260" cy="70" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="260" y="74.93" fill="#fff" font-size="14.5" font-weight="700">13</text>
+  <text x="290" y="74.93" fill="#8497b3" font-size="14.5" font-weight="500">14</text>
+  <path d="M281,76L299,64" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="110" y="104.93" fill="#8497b3" font-size="14.5" font-weight="500">15</text>
+  <path d="M101,106L119,94" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="140" y="104.93" fill="#8497b3" font-size="14.5" font-weight="500">16</text>
+  <path d="M131,106L149,94" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="170" cy="100" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="170" y="104.93" fill="#fff" font-size="14.5" font-weight="700">17</text>
+  <text x="200" y="104.93" fill="#8497b3" font-size="14.5" font-weight="500">18</text>
+  <path d="M191,106L209,94" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="230" cy="100" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="230" y="104.93" fill="#fff" font-size="14.5" font-weight="700">19</text>
+  <text x="260" y="104.93" fill="#8497b3" font-size="14.5" font-weight="500">20</text>
+  <path d="M251,106L269,94" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="290" y="104.93" fill="#8497b3" font-size="14.5" font-weight="500">21</text>
+  <path d="M281,106L299,94" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="110" y="134.93" fill="#8497b3" font-size="14.5" font-weight="500">22</text>
+  <path d="M101,136L119,124" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="140" cy="130" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="140" y="134.93" fill="#fff" font-size="14.5" font-weight="700">23</text>
+  <text x="170" y="134.93" fill="#8497b3" font-size="14.5" font-weight="500">24</text>
+  <path d="M161,136L179,124" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="200" y="134.93" fill="#8497b3" font-size="14.5" font-weight="500">25</text>
+  <path d="M191,136L209,124" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="230" y="134.93" fill="#8497b3" font-size="14.5" font-weight="500">26</text>
+  <path d="M221,136L239,124" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="260" y="134.93" fill="#8497b3" font-size="14.5" font-weight="500">27</text>
+  <path d="M251,136L269,124" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="290" y="134.93" fill="#8497b3" font-size="14.5" font-weight="500">28</text>
+  <path d="M281,136L299,124" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="110" cy="160" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="110" y="164.93" fill="#fff" font-size="14.5" font-weight="700">29</text>
+  <text x="140" y="164.93" fill="#8497b3" font-size="14.5" font-weight="500">30</text>
+  <path d="M131,166L149,154" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="170" cy="160" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="170" y="164.93" fill="#fff" font-size="14.5" font-weight="700">31</text>
+  <text x="200" y="164.93" fill="#8497b3" font-size="14.5" font-weight="500">32</text>
+  <path d="M191,166L209,154" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="230" y="164.93" fill="#8497b3" font-size="14.5" font-weight="500">33</text>
+  <path d="M221,166L239,154" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="260" y="164.93" fill="#8497b3" font-size="14.5" font-weight="500">34</text>
+  <path d="M251,166L269,154" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="290" y="164.93" fill="#8497b3" font-size="14.5" font-weight="500">35</text>
+  <path d="M281,166L299,154" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="110" y="194.93" fill="#8497b3" font-size="14.5" font-weight="500">36</text>
+  <path d="M101,196L119,184" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="140" cy="190" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="140" y="194.93" fill="#fff" font-size="14.5" font-weight="700">37</text>
+  <text x="170" y="194.93" fill="#8497b3" font-size="14.5" font-weight="500">38</text>
+  <path d="M161,196L179,184" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="200" y="194.93" fill="#8497b3" font-size="14.5" font-weight="500">39</text>
+  <path d="M191,196L209,184" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="230" y="194.93" fill="#8497b3" font-size="14.5" font-weight="500">40</text>
+  <path d="M221,196L239,184" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="260" cy="190" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="260" y="194.93" fill="#fff" font-size="14.5" font-weight="700">41</text>
+  <text x="290" y="194.93" fill="#8497b3" font-size="14.5" font-weight="500">42</text>
+  <path d="M281,196L299,184" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="110" cy="220" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="110" y="224.93" fill="#fff" font-size="14.5" font-weight="700">43</text>
+  <text x="140" y="224.93" fill="#8497b3" font-size="14.5" font-weight="500">44</text>
+  <path d="M131,226L149,214" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="170" y="224.93" fill="#8497b3" font-size="14.5" font-weight="500">45</text>
+  <path d="M161,226L179,214" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="200" y="224.93" fill="#8497b3" font-size="14.5" font-weight="500">46</text>
+  <path d="M191,226L209,214" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <circle cx="230" cy="220" r="13.5" fill="url(#glow)" stroke="#285ca4" stroke-width="0.6"/>
+  <text x="230" y="224.93" fill="#fff" font-size="14.5" font-weight="700">47</text>
+  <text x="260" y="224.93" fill="#8497b3" font-size="14.5" font-weight="500">48</text>
+  <path d="M251,226L269,214" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  <text x="290" y="224.93" fill="#8497b3" font-size="14.5" font-weight="500">49</text>
+  <path d="M281,226L299,214" stroke="#597ca188" stroke-width="1.6" fill="none"/>
+  </g>
+</svg>

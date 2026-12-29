@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" fill="none">
+  <title>模 13 的余数圆盘，2 和 7 互为逆元</title>
+  <defs>
+    <linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#eafff8"/><stop offset="1" stop-color="#bceadf"/></linearGradient>
+    <linearGradient id="glow" x2=".45" y2="1"><stop stop-color="#2db9b7"/><stop offset="1" stop-color="#0c737c"/></linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.15" fill="#2db9b7" opacity=".23"/></pattern>
+    <path id="star" d="M0-9Q1-1 9 0Q1 1 0 9Q-1 1-9 0Q-1-1 0-9" fill="#2db9b7"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h400v260H0z"/><path fill="url(#dots)" d="M0 0h400v260H0z"/>
+  <g opacity=".65"><use href="#star" x="51" y="60"/><use href="#star" x="364" y="153"/><use href="#star" x="77" y="211"/><use href="#star" x="305" y="34"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="200" cy="130" r="106" fill="#fff" stroke="#2db9b7" stroke-width="1"/>
+  <circle cx="200" cy="130" r="98" fill="#d5f7f0" stroke="#0c737c" stroke-width="2"/>
+  <circle cx="200" cy="130" r="79" fill="none" stroke="#2db9b7" stroke-width="1"/>
+  <path d="M200,38L200,32" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <path d="M242.75,48.54L245.54,43.23" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <path d="M275.71,77.74L280.65,74.33" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <path d="M291.33,118.91L297.29,118.19" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <path d="M286.02,162.62L291.63,164.75" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <path d="M261.01,198.86L264.99,203.35" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <path d="M222.02,219.33L223.45,225.15" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <path d="M177.98,219.33L176.55,225.15" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <path d="M138.99,198.86L135.01,203.35" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <path d="M113.98,162.62L108.37,164.75" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <path d="M108.67,118.91L102.71,118.19" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <path d="M124.29,77.74L119.35,74.33" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <path d="M157.25,48.54L154.46,43.23" stroke="#0c737c" stroke-width="2.5" fill="none"/>
+  <text x="200" y="56.76" fill="#0c737c" font-size="14" font-weight="700">0</text>
+  <text x="236.25" y="65.69" fill="#0c737c" font-size="14" font-weight="700">1</text>
+  <text x="264.19" y="90.45" fill="#0c737c" font-size="14" font-weight="700">2</text>
+  <text x="277.43" y="125.36" fill="#0c737c" font-size="14" font-weight="700">3</text>
+  <text x="272.93" y="162.42" fill="#0c737c" font-size="14" font-weight="700">4</text>
+  <text x="251.72" y="193.14" fill="#0c737c" font-size="14" font-weight="700">5</text>
+  <text x="218.67" y="210.49" fill="#0c737c" font-size="14" font-weight="700">6</text>
+  <text x="181.33" y="210.49" fill="#0c737c" font-size="14" font-weight="700">7</text>
+  <text x="148.28" y="193.14" fill="#0c737c" font-size="14" font-weight="700">8</text>
+  <text x="127.07" y="162.42" fill="#0c737c" font-size="14" font-weight="700">9</text>
+  <text x="122.57" y="125.36" fill="#0c737c" font-size="14" font-weight="700">10</text>
+  <text x="135.81" y="90.45" fill="#0c737c" font-size="14" font-weight="700">11</text>
+  <text x="163.75" y="65.69" fill="#0c737c" font-size="14" font-weight="700">12</text>
+  <circle cx="200" cy="130" r="54" fill="#fff" stroke="#2db9b7" stroke-width="1.6"/>
+  <circle cx="264.19" cy="87.69" r="16" fill="#0c737c" stroke="#0c737c" stroke-width="1"/>
+  <circle cx="264.19" cy="85.69" r="15" fill="#ffbc68" stroke="#fff" stroke-width="2.3"/>
+  <text x="264.19" y="91.13" fill="#213050" font-size="16" font-weight="700">2</text>
+  <circle cx="181.33" cy="207.73" r="16" fill="#0c737c" stroke="#0c737c" stroke-width="1"/>
+  <circle cx="181.33" cy="205.73" r="15" fill="url(#glow)" stroke="#fff" stroke-width="2.3"/>
+  <text x="181.33" y="211.17" fill="#fff" font-size="16" font-weight="700">7</text>
+  <text x="200" y="125.82" fill="#0c737c" font-size="23" font-weight="700">2 × 7</text>
+  <text x="200" y="154.16" fill="#0c737c" font-size="24" font-weight="700">≡ 1</text>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" fill="none">
+  <title>相隔 12 与 18 的两只钟同步指向第 29 分钟</title>
+  <defs>
+    <linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#fff5f3"/><stop offset="1" stop-color="#f2d5ff"/></linearGradient>
+    <linearGradient id="glow" x2=".45" y2="1"><stop stop-color="#c076d0"/><stop offset="1" stop-color="#934388"/></linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.15" fill="#c076d0" opacity=".23"/></pattern>
+    <path id="star" d="M0-9Q1-1 9 0Q1 1 0 9Q-1 1-9 0Q-1-1 0-9" fill="#c076d0"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h400v260H0z"/><path fill="url(#dots)" d="M0 0h400v260H0z"/>
+  <g opacity=".65"><use href="#star" x="51" y="60"/><use href="#star" x="364" y="153"/><use href="#star" x="77" y="211"/><use href="#star" x="305" y="34"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="134" cy="94" r="74" fill="#fff" stroke="#c076d0" stroke-width="1"/>
+  <circle cx="134" cy="94" r="66" fill="#f6e5ff" stroke="#934388" stroke-width="2"/>
+  <circle cx="134" cy="94" r="47" fill="none" stroke="#c076d0" stroke-width="1"/>
+  <path d="M134,34L134,28" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M164,42.04L167,36.84" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M185.96,64L191.16,61" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M194,94L200,94" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M185.96,124L191.16,127" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M164,145.96L167,151.16" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M134,154L134,160" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M104,145.96L101,151.16" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M82.04,124L76.84,127" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M74,94L68,94" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M82.04,64L76.84,61" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M104,42.04L101,36.84" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <circle cx="134" cy="94" r="42" fill="#fff" stroke="#fff" stroke-width="1"/>
+  <text x="134" y="76.42" fill="#934388" font-size="13" font-weight="700">mod 12</text>
+  <path d="M134,94L165,147.69" stroke="#934388" stroke-width="4.5" fill="none"/>
+  <circle cx="134" cy="94" r="5" fill="#ff9877" stroke="#934388" stroke-width="1.6"/>
+  <circle cx="165.5" cy="150.56" r="14" fill="#934388" stroke="#934388" stroke-width="1"/>
+  <circle cx="165.5" cy="148.56" r="13" fill="#ff9877" stroke="#fff" stroke-width="2.3"/>
+  <text x="165.5" y="153.15" fill="#213050" font-size="13.5" font-weight="700">5</text>
+  <circle cx="271" cy="162" r="74" fill="#fff" stroke="#c076d0" stroke-width="1"/>
+  <circle cx="271" cy="162" r="66" fill="#f6e5ff" stroke="#934388" stroke-width="2"/>
+  <circle cx="271" cy="162" r="47" fill="none" stroke="#c076d0" stroke-width="1"/>
+  <path d="M271,102L271,96" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M291.52,105.62L293.57,99.98" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M309.57,116.04L313.42,111.44" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M322.96,132L328.16,129" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M330.09,151.58L336,150.54" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M330.09,172.42L336,173.46" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M322.96,192L328.16,195" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M309.57,207.96L313.42,212.56" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M291.52,218.38L293.57,224.02" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M271,222L271,228" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M250.48,218.38L248.43,224.02" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M232.43,207.96L228.58,212.56" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M219.04,192L213.84,195" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M211.91,172.42L206,173.46" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M211.91,151.58L206,150.54" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M219.04,132L213.84,129" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M232.43,116.04L228.58,111.44" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <path d="M250.48,105.62L248.43,99.98" stroke="#934388" stroke-width="2.5" fill="none"/>
+  <circle cx="271" cy="162" r="42" fill="#fff" stroke="#fff" stroke-width="1"/>
+  <text x="271" y="144.42" fill="#934388" font-size="13" font-weight="700">mod 18</text>
+  <path d="M271,162L231.15,209.49" stroke="#934388" stroke-width="4.5" fill="none"/>
+  <circle cx="271" cy="162" r="5" fill="#ff9877" stroke="#934388" stroke-width="1.6"/>
+  <circle cx="230.5" cy="212.26" r="14" fill="#934388" stroke="#934388" stroke-width="1"/>
+  <circle cx="230.5" cy="210.26" r="13" fill="#ff9877" stroke="#fff" stroke-width="2.3"/>
+  <text x="230.5" y="214.85" fill="#213050" font-size="13.5" font-weight="700">11</text>
+  <text x="101" y="212.56" fill="#213050" font-size="34" font-weight="700">29</text>
+  <path d="M124 201H180" stroke="#c076d0" stroke-width="2" fill="none" stroke-dasharray="4 5"/>
+  </g>
+</svg>
