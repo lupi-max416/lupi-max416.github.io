@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <title>按距离分三层的广度优先遍历树</title>
+  <defs>
+    <linearGradient id="paper" x2=".78" y2="1">
+      <stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffe0b4"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="24" patternUnits="userSpaceOnUse" x="8" y="8">
+      <path d="M0 0 48 24M48 0 0 24" stroke="#d28b31" stroke-width=".8" opacity=".2"/>
+    </pattern>
+    <linearGradient id="coral" x2=".45" y2="1">
+      <stop stop-color="#ffb276"/><stop offset="1" stop-color="#fa6543"/>
+    </linearGradient>
+    <linearGradient id="orange" x2=".45" y2="1">
+      <stop stop-color="#ffdc85"/><stop offset="1" stop-color="#ff983b"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".45" y2="1">
+      <stop stop-color="#fff5a1"/><stop offset="1" stop-color="#ffc334"/>
+    </linearGradient>
+    <radialGradient id="blur">
+      <stop stop-color="#d47718" stop-opacity=".46"/><stop offset="1" stop-color="#dc7f20" stop-opacity="0"/>
+    </radialGradient>
+    <g id="disc">
+      <ellipse cx="4" cy="12" rx="40" ry="24" fill="url(#blur)"/>
+      <path d="M-24 0v8a24 19 0 0 0 48 0V0Z" fill="currentColor"/>
+      <ellipse rx="24" ry="19" stroke="#fff" stroke-width="2.5" fill="inherit"/>
+      <ellipse rx="7.5" ry="6" fill="#fffef4"/>
+    </g>
+    <path id="plus" d="M-5 0H5M0-5V5" stroke="#dc8523" stroke-width="2" stroke-linecap="round"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h400v260H0z"/>
+  <path fill="url(#grid)" d="M0 0h400v260H0z"/>
+  <g opacity=".71">
+    <use href="#plus" x="65" y="72"/><use href="#plus" x="289" y="222"/>
+    <use href="#plus" x="338" y="56"/><use href="#plus" x="41" y="151"/>
+  </g>
+  <g fill="#fff" fill-opacity=".42" stroke="#d6923b" stroke-opacity=".63" stroke-dasharray="4 5" stroke-width="1.6">
+    <ellipse cx="200" cy="53" rx="77" ry="24"/>
+    <ellipse cx="200" cy="132" rx="134" ry="26"/>
+    <ellipse cx="200" cy="210" rx="180" ry="29"/>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M74 202 116 124 158 202M242 202 284 124 326 202M116 124 200 47 284 124" stroke="#fff" stroke-width="10"/>
+    <path d="M74 202 116 124 158 202M242 202 284 124 326 202" stroke="#e9a236" stroke-width="4.5"/>
+    <path d="M116 124 200 47 284 124" stroke="#ec762a" stroke-width="5"/>
+  </g>
+  <g color="#da9a12" fill="url(#gold)">
+    <use href="#disc" transform="translate(74 202) scale(.88)"/>
+    <use href="#disc" transform="translate(158 202) scale(.88)"/>
+    <use href="#disc" transform="translate(242 202) scale(.88)"/>
+    <use href="#disc" transform="translate(326 202) scale(.88)"/>
+  </g>
+  <g color="#de721c" fill="url(#orange)">
+    <use href="#disc" x="116" y="124"/><use href="#disc" x="284" y="124"/>
+  </g>
+  <use href="#disc" transform="translate(200 47) scale(1.17)" color="#cf4d22" fill="url(#coral)"/>
+</svg>

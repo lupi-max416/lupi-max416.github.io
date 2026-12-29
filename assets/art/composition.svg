@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <title>蓝色坐标网格上的剪切变换</title>
+  <defs>
+    <linearGradient id="paper" x2=".85" y2="1">
+      <stop stop-color="#f0faff"/><stop offset="1" stop-color="#c2dcff"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="24" patternUnits="userSpaceOnUse" x="16" y="3">
+      <path d="M0 0 48 24M48 0 0 24" stroke="#4b87df" stroke-width=".8" opacity=".22"/>
+    </pattern>
+    <linearGradient id="top" x2=".4" y2="1">
+      <stop stop-color="#c7faff"/><stop offset="1" stop-color="#6ec7ff"/>
+    </linearGradient>
+    <linearGradient id="front" x2=".1" y2="1">
+      <stop stop-color="#66ceff"/><stop offset="1" stop-color="#3686fc"/>
+    </linearGradient>
+    <linearGradient id="side" x1=".2" y1=".1" x2=".7" y2="1">
+      <stop stop-color="#418eff"/><stop offset="1" stop-color="#214cc6"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#2463d9" stop-opacity=".48"/><stop offset="1" stop-color="#346dd7" stop-opacity="0"/>
+    </radialGradient>
+    <path id="plus" d="M-5 0H5M0-5V5" stroke="#427ecf" stroke-width="2" stroke-linecap="round"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h400v260H0z"/>
+  <path fill="url(#grid)" d="M0 0h400v260H0z"/>
+  <ellipse cx="207" cy="179" rx="139" ry="67" fill="url(#shadow)"/>
+  <g opacity=".65">
+    <use href="#plus" x="50" y="65"/><use href="#plus" x="322" y="211"/>
+    <use href="#plus" x="357" y="92"/>
+  </g>
+  <path d="M44 100 329 242M55 240 356 90" stroke="#427ecf" stroke-dasharray="5 6" stroke-width="1.4"/>
+  <path d="M186 222 31 144m155 78 165-83M186 222V41" stroke="#3266bc" stroke-width="2"/>
+  <path d="m29 143 14 1-5 10zm324-5-14 1 5 10zM186 37l-6 13h12z" fill="#3266bc"/>
+  <path d="M90 174 186 126 282 174 186 222Z" fill="#3574e6" opacity=".17" transform="translate(17 3)"/>
+  <g stroke="#457dcd" stroke-dasharray="4 5" stroke-width="1.8">
+    <path d="M90 174V78l96-48 96 48v96M90 78l96 48 96-48"/>
+  </g>
+  <g stroke-linejoin="round" stroke-width="2">
+    <path d="M90 174 186 222 218 126 122 78Z" fill="url(#front)" stroke="#297ae6"/>
+    <path d="M186 222 282 174 314 78 218 126Z" fill="url(#side)" stroke="#214eb5"/>
+    <path d="M122 78 218 126 314 78 218 30Z" fill="url(#top)" stroke="#349ce5"/>
+    <path d="M101 142l96 48 96-48M111 110l96 48 96-48M122 190l32-96 96-48M154 206l32-96 96-48M218 206l32-96-96-48M250 190l32-96-96-48" stroke="#e6faff" opacity=".76"/>
+    <path d="m122 78 96 48 96-48m-96 48-32 96" stroke="#fff" stroke-width="3.1"/>
+    <path d="M122 78 218 30 314 78" stroke="#f6ffff" stroke-width="2.8"/>
+  </g>
+  <path d="M75 136q-5-50 44-81" stroke="#2867d9" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="m125 51-10 16-3-8-8-3z" fill="#2867d9"/>
+  <g fill="#2355bf" stroke="#fff" stroke-width="2.6">
+    <circle cx="186" cy="222" r="5.2"/><circle cx="218" cy="126" r="5.2"/>
+    <circle cx="90" cy="174" r="4.3"/><circle cx="282" cy="174" r="4.3"/>
+  </g>
+</svg>

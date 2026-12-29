@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <title>从起点到终点的三条两步游走</title>
+  <defs>
+    <linearGradient id="paper" x2=".85" y2="1">
+      <stop stop-color="#f8f7ff"/><stop offset="1" stop-color="#d4d1ff"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="24" patternUnits="userSpaceOnUse" x="8" y="10">
+      <path d="M0 0 48 24M48 0 0 24" stroke="#7965d8" stroke-width=".8" opacity=".20"/>
+    </pattern>
+    <linearGradient id="violet" x2=".45" y2="1">
+      <stop stop-color="#c8baff"/><stop offset=".48" stop-color="#9883fc"/><stop offset="1" stop-color="#6d4de9"/>
+    </linearGradient>
+    <linearGradient id="azure" x2=".25" y2="1">
+      <stop stop-color="#94faff"/><stop offset="1" stop-color="#287bfe"/>
+    </linearGradient>
+    <radialGradient id="blur">
+      <stop stop-color="#5542c2" stop-opacity=".43"/><stop offset="1" stop-color="#6157bd" stop-opacity="0"/>
+    </radialGradient>
+    <path id="plus" d="M-5 0H5M0-5V5" stroke="#7966db" stroke-width="2" stroke-linecap="round"/>
+    <g id="disc">
+      <ellipse cx="4" cy="13" rx="43" ry="26" fill="url(#blur)"/>
+      <path d="M-25 0v8a25 20 0 0 0 50 0V0Z" fill="currentColor"/>
+      <ellipse rx="25" ry="20" stroke="#fff" stroke-width="2.6" fill="inherit"/>
+      <ellipse rx="8.5" ry="6.7" fill="#faffff"/>
+    </g>
+    <path id="arrow" d="m-7-8 18 8-18 8 3-8z"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h400v260H0z"/>
+  <path fill="url(#grid)" d="M0 0h400v260H0z"/>
+  <g opacity=".66">
+    <use href="#plus" x="54" y="67"/><use href="#plus" x="349" y="193"/>
+    <use href="#plus" x="322" y="45"/><use href="#plus" x="80" y="215"/>
+  </g>
+  <path d="M200 15v232M29 130h342" stroke="#8072d7" stroke-width="1.6" stroke-dasharray="4 6" opacity=".6"/>
+  <ellipse cx="200" cy="130" rx="139" ry="83" stroke="#7864df" stroke-width="1.3" stroke-dasharray="4 6" opacity=".5"/>
+  <g stroke-linejoin="round">
+    <path d="M65 130 200 48 335 130 200 205ZM65 130H335" stroke="#fff" stroke-width="9" opacity=".82"/>
+    <path d="M65 130 200 48 335 130 200 205Z" stroke="#8163ee" stroke-width="4"/>
+    <path d="M65 130H335" stroke="#2f8bf0" stroke-width="4.5"/>
+  </g>
+  <g fill="#6147d5">
+    <use href="#arrow" transform="translate(138 86) rotate(-31)"/>
+    <use href="#arrow" transform="translate(270 91) rotate(31)"/>
+    <use href="#arrow" transform="translate(138 171) rotate(29)"/>
+    <use href="#arrow" transform="translate(270 166) rotate(-29)"/>
+  </g>
+  <g fill="#2578de">
+    <use href="#arrow" x="138" y="130"/><use href="#arrow" x="270" y="130"/>
+  </g>
+  <g color="#4c3db4" fill="url(#violet)">
+    <use href="#disc" transform="translate(65 130) scale(1.18)"/>
+    <use href="#disc" transform="translate(335 130) scale(1.18)"/>
+    <use href="#disc" x="200" y="48"/>
+    <use href="#disc" x="200" y="205"/>
+  </g>
+  <use href="#disc" x="200" y="130" color="#2952c2" fill="url(#azure)"/>
+</svg>

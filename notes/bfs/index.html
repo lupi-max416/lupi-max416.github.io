@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN" id="top">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BFS 为什么能找到最短路？ · Lupi space</title>
+<meta name="description" content="跟着队列走一遍四个车站，看看第一次发现终点时为什么已经能确定最少乘车段数。">
+<meta name="author" content="Lupi">
+<link rel="canonical" href="https://lupi-max416.github.io/notes/bfs/">
+<meta property="og:title" content="BFS 为什么能找到最短路？ · Lupi space"><meta property="og:type" content="article"><meta property="og:url" content="https://lupi-max416.github.io/notes/bfs/"><meta property="og:description" content="跟着队列走一遍四个车站，看看第一次发现终点时为什么已经能确定最少乘车段数。"><meta property="og:image" content="https://lupi-max416.github.io/assets/window.webp"><meta property="og:locale" content="zh_CN">
+<link rel="alternate" type="application/atom+xml" title="Lupi space" href="../../atom.xml">
+<link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
+<script>try{let t=localStorage.getItem('lupi-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/katex.css">
+<link rel="stylesheet" href="../../assets/site.css">
+</head><body class="inside reading" data-root="../../"><a class="skip" href="#main">跳到正文</a><header class="mast " id="mast"><div class="wrap mast-in">
+ <a class="brand" href="../../index.html"><span class="avatar"><img src="../../assets/ina.webp" width="440" height="600" alt="伊蕾娜手捧白花"></span><span>Lupi</span></a>
+ <nav aria-label="主导航" id="nav"><a href="../../index.html" >首页</a><a href="../../courses/index.html" aria-current="page">课程</a><a href="../../archives/index.html" >归档</a><a href="../../about/index.html" >关于</a></nav>
+ <div class="actions">
+ <button class="search-btn" data-search aria-label="搜索文章" title="搜索文章 (Ctrl K)"><svg aria-hidden="true" class="lucide lucide-search" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /> </svg><span>搜索</span><kbd>Ctrl K</kbd></button>
+ <button id="theme" class="round" title="切换深浅色" aria-label="切换深浅色"><svg aria-hidden="true" class="lucide lucide-moon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /> </svg><svg aria-hidden="true" class="lucide lucide-sun" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /> </svg></button>
+ <button class="round" id="menu" aria-label="展开导航" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" class="lucide lucide-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /> </svg><svg aria-hidden="true" class="lucide lucide-x" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg></button>
+ </div></div></header>
+<main id="main" class="wrap"><div class="readline"></div><div class="article-layout">
+ <article class="entry">
+ <a class="back" href="../../courses/data-structures/index.html"><svg aria-hidden="true" class="lucide lucide-arrow-left" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /> </svg>数据结构</a>
+ <h1>BFS 为什么能找到最短路？</h1>
+ <div class="byline"><span class="avatar"><img src="../../assets/ina.webp" width="440" height="600" alt="伊蕾娜手捧白花"></span>示例笔记<time datetime="2026-12-29">2026-12-29</time><span>4 分钟阅读</span></div>
+ <details class="inline-toc"><summary>本篇目录</summary><a href="#section-1" class="h2">两条线路在 D 汇合</a><a href="#section-2" class="h2">为什么第一次发现就够了</a><a href="#section-3" class="h2">用前驱把路线拼回来</a><a href="#section-4" class="h2">留一道自测</a></details>
+ <div class="prose"><h2 id="section-1">两条线路在 D 汇合</h2>
+<p>从 A 出发能到 B 和 C，这两站都能去 D，D 还能回到 A。假设每坐一段车都算一步，要找从 A 到 D 步数最少的路线。广度优先搜索（BFS）会先检查一步能到的站，再检查两步能到的站。</p>
+<p>按 B、C 的顺序访问 A 的邻居，队列左端是下一次要取出的站。下表记录了每次处理完一个站之后的状态。</p>
+<table>
+<thead>
+<tr>
+<th>刚处理的站</th>
+<th>队列</th>
+<th>新发现的站</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>尚未出发</td>
+<td>A</td>
+<td>A，距离 0</td>
+</tr>
+<tr>
+<td>A</td>
+<td>B、C</td>
+<td>B 和 C，距离 1</td>
+</tr>
+<tr>
+<td>B</td>
+<td>C、D</td>
+<td>D，距离 2</td>
+</tr>
+<tr>
+<td>C</td>
+<td>D</td>
+<td>无</td>
+</tr>
+<tr>
+<td>D</td>
+<td>空</td>
+<td>无</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-2">为什么第一次发现就够了</h2>
+<p>队列先进先出。处理距离为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 的站时，新发现的邻居都被加到队尾。已经在排队的同层站点会先处理完，下一层才会轮到。因此各站被取出时，记录的距离不会下降。</p>
+<p>还要确认这样的分层没有错过近路。从起点出发，零步能到的只有它自己。假设所有在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 步内可达的站都已在前 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k+1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 层中被发现。任取一条长为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k+1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 的路线，它的倒数第二站必定在这些层里。只要把这些站的出边查完，路线的终点也一定会被发现。由此逐层推下去，能更早到达的站绝不会被拖到后面才发现。</p>
+<h2 id="section-3">用前驱把路线拼回来</h2>
+<p>发现新站时记下它是从哪一站来的。这个记录还可以兼作访问标记。等到搜索结束，从终点顺着前驱走回起点，再反转一次，就得到一条最短路线。</p>
+<pre class="codebox"><span class="code-header"><span>python</span><button data-copy><svg aria-hidden="true" class="lucide lucide-copy" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /> </svg>复制代码</button></span><code class="hljs"><span class="hljs-keyword">from</span> collections <span class="hljs-keyword">import</span> deque
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">shortest_path</span>(<span class="hljs-params">graph, start, end</span>):
+    queue = deque([start])
+    prev = {start: <span class="hljs-literal">None</span>}
+    <span class="hljs-keyword">while</span> queue:
+        u = queue.<span class="hljs-title function_ invoke__">popleft</span>()
+        <span class="hljs-keyword">if</span> u == end:
+            <span class="hljs-keyword">break</span>
+        <span class="hljs-keyword">for</span> v <span class="hljs-keyword">in</span> graph.<span class="hljs-title function_ invoke__">get</span>(u, []):
+            <span class="hljs-keyword">if</span> v <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> prev:
+                prev[v] = u
+                queue.<span class="hljs-title function_ invoke__">append</span>(v)
+
+    <span class="hljs-keyword">if</span> end <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> prev:
+        <span class="hljs-keyword">return</span> []
+    path = []
+    <span class="hljs-keyword">while</span> end <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> <span class="hljs-literal">None</span>:
+        path.<span class="hljs-title function_ invoke__">append</span>(end)
+        end = prev[end]
+    <span class="hljs-keyword">return</span> path[::-<span class="hljs-number">1</span>]
+
+graph = {<span class="hljs-string">&quot;A&quot;</span>: [<span class="hljs-string">&quot;B&quot;</span>, <span class="hljs-string">&quot;C&quot;</span>], <span class="hljs-string">&quot;B&quot;</span>: [<span class="hljs-string">&quot;D&quot;</span>],
+         <span class="hljs-string">&quot;C&quot;</span>: [<span class="hljs-string">&quot;D&quot;</span>], <span class="hljs-string">&quot;D&quot;</span>: [<span class="hljs-string">&quot;A&quot;</span>]}
+<span class="hljs-keyword">assert</span> shortest_path(graph, <span class="hljs-string">&quot;A&quot;</span>, <span class="hljs-string">&quot;D&quot;</span>) == [<span class="hljs-string">&quot;A&quot;</span>, <span class="hljs-string">&quot;B&quot;</span>, <span class="hljs-string">&quot;D&quot;</span>]
+</code></pre>
+<p>这里在入队时就写入 <code>prev</code>。B 发现 D 后，C 再遇到 D 就会直接跳过它。如果等到出队才标记，D 可能被重复加入队列。使用邻接表时，每个可达站点最多入队一次，每条出边最多检查一次，总时间为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>V</mi><mo>+</mo><mi>E</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(V+E)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mclose">)</span></span></span></span>。</p>
+<h2 id="section-4">留一道自测</h2>
+<p>把 A 的邻居顺序改为 C、B，结果会变吗？这次会得到 A、C、D，长度仍然是两步。最短路线可以有多条，邻居顺序决定了先找到哪一条。</p>
+<p>如果每段乘车时间不同，步数最少的路线未必最快。要优化总时间且边权非负时，可以改用 Dijkstra 算法。</p>
+</div><div class="tags"><button type="button" data-tag="广度优先搜索"># 广度优先搜索</button><button type="button" data-tag="最短路"># 最短路</button><button type="button" data-tag="Python"># Python</button></div>
+ <nav class="post-nav"><a href="../../notes/graph/index.html"><small>← 上一节</small>邻接表和邻接矩阵怎么选？</a><span></span></nav>
+ </article><aside class="contents"><h2><svg aria-hidden="true" class="lucide lucide-list" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <path d="M3 5h.01" /> <path d="M3 12h.01" /> <path d="M3 19h.01" /> <path d="M8 5h13" /> <path d="M8 12h13" /> <path d="M8 19h13" /> </svg>本篇目录</h2><a href="#section-1" class="h2">两条线路在 D 汇合</a><a href="#section-2" class="h2">为什么第一次发现就够了</a><a href="#section-3" class="h2">用前驱把路线拼回来</a><a href="#section-4" class="h2">留一道自测</a><h2><svg aria-hidden="true" class="lucide lucide-book-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /> </svg>数据结构</h2><a href="../../notes/graph/index.html" >邻接表和邻接矩阵怎么选？</a><a href="../../notes/bfs/index.html" aria-current="page">BFS 为什么能找到最短路？</a></aside>
+ </div></main>
+<footer><div class="wrap"><div>© 2025–2026 Lupi <span>·</span> <a href="../../about/index.html#credits">插画与署名</a></div><div><a href="https://github.com/lupi-max416" target="_blank" rel="noopener"><svg aria-hidden="true" class="lucide lucide-code-xml" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /> </svg>GitHub</a><a href="../../atom.xml"><svg aria-hidden="true" class="lucide lucide-rss" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <path d="M4 11a9 9 0 0 1 9 9" /> <path d="M4 4a16 16 0 0 1 16 16" /> <circle cx="5" cy="19" r="1" /> </svg>订阅</a></div></div></footer>
+ <a class="round" id="totop" href="#top" aria-label="回到顶部"><svg aria-hidden="true" class="lucide lucide-arrow-up" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /> </svg></a>
+ <dialog id="finder" aria-label="搜索文章"><form method="dialog" class="find-bar"><svg aria-hidden="true" class="lucide lucide-search" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /> </svg><input id="query" type="search" aria-label="关键词" placeholder="搜索标题、课程、标签或正文" autocomplete="off"><button type="submit" class="round" aria-label="关闭搜索"><svg aria-hidden="true" class="lucide lucide-x" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" > <path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg></button></form>
+ <div id="result-title" role="status"></div><div id="results"></div></dialog>
+ <script src="../../assets/lookup.js" defer></script><script src="../../assets/site.js" defer></script>
+</body></html>

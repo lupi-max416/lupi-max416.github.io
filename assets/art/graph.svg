@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <title>四个顶点的无向图及对应的邻接矩阵</title>
+  <defs>
+    <linearGradient id="paper" x2=".8" y2="1">
+      <stop stop-color="#edfff9"/><stop offset="1" stop-color="#bfeee6"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="24" patternUnits="userSpaceOnUse" x="7" y="11">
+      <path d="M0 0 48 24M48 0 0 24" stroke="#208e86" stroke-width=".8" opacity=".2"/>
+    </pattern>
+    <linearGradient id="jade" x2=".5" y2="1">
+      <stop stop-color="#89faeb"/><stop offset="1" stop-color="#09b1a1"/>
+    </linearGradient>
+    <linearGradient id="teal" x2=".38" y2="1">
+      <stop stop-color="#64d8df"/><stop offset="1" stop-color="#038694"/>
+    </linearGradient>
+    <radialGradient id="blur">
+      <stop stop-color="#057d80" stop-opacity=".38"/><stop offset="1" stop-color="#04877e" stop-opacity="0"/>
+    </radialGradient>
+    <g id="disc">
+      <ellipse cx="4" cy="13" rx="34" ry="23" fill="url(#blur)"/>
+      <path d="M-20 0v7a20 16 0 0 0 40 0V0Z" fill="#007679"/>
+      <ellipse rx="20" ry="16" stroke="#fff" stroke-width="2.5" fill="inherit"/>
+      <ellipse rx="6.4" ry="5.2" fill="#f5fffc"/>
+    </g>
+    <g id="one">
+      <rect y="4" width="24" height="23" rx="4" fill="#067977"/>
+      <rect width="24" height="23" rx="4" fill="url(#jade)" stroke="#f8ffff" stroke-width="1.2"/>
+    </g>
+    <rect id="zero" y="3" width="24" height="23" rx="4" fill="#d3f3ed" stroke="#89cdc6" stroke-width="1.35"/>
+    <path id="plus" d="M-5 0H5M0-5V5" stroke="#209c96" stroke-width="2" stroke-linecap="round"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h400v260H0z"/>
+  <path fill="url(#grid)" d="M0 0h400v260H0z"/>
+  <g opacity=".66">
+    <use href="#plus" x="44" y="62"/><use href="#plus" x="350" y="223"/>
+    <use href="#plus" x="287" y="35"/><use href="#plus" x="180" y="211"/>
+  </g>
+  <path d="M24 129h182M115 27v203" stroke="#1b928c" stroke-width="1.6" stroke-dasharray="4 6" opacity=".6"/>
+  <circle cx="115" cy="129" r="72" stroke="#299991" stroke-dasharray="4 5" opacity=".48"/>
+  <path d="M49 129 115 62 181 129 115 195Z" fill="#fff" opacity=".46"/>
+  <g stroke-linejoin="round">
+    <path d="M49 129 115 62 181 129 115 195ZM115 62V195" stroke="#fff" stroke-width="9"/>
+    <path d="M49 129 115 62 181 129 115 195ZM115 62V195" stroke="#098c86" stroke-width="4"/>
+  </g>
+  <g fill="url(#jade)">
+    <use href="#disc" x="49" y="129"/><use href="#disc" x="181" y="129"/>
+  </g>
+  <g fill="url(#teal)">
+    <use href="#disc" x="115" y="62"/><use href="#disc" x="115" y="195"/>
+  </g>
+  <g transform="translate(228 70)">
+    <rect x="-10" y="-10" rx="6" width="140" height="145" fill="#f8ffff" opacity=".6"/>
+    <path d="M2-9h-14v142H2M118-9h14v142h-14" stroke="#096e77" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Clockwise from the left vertex. Filled squares are edges. -->
+    <use href="#zero"/><use href="#one" x="32"/><use href="#zero" x="64"/><use href="#one" x="96"/>
+    <use href="#one" y="32"/><use href="#zero" x="32" y="32"/><use href="#one" x="64" y="32"/><use href="#one" x="96" y="32"/>
+    <use href="#zero" y="64"/><use href="#one" x="32" y="64"/><use href="#zero" x="64" y="64"/><use href="#one" x="96" y="64"/>
+    <use href="#one" y="96"/><use href="#one" x="32" y="96"/><use href="#one" x="64" y="96"/><use href="#zero" x="96" y="96"/>
+  </g>
+</svg>
