@@ -2,6 +2,8 @@
 
 [博客首页](https://lupi-max416.github.io/) · [课程](https://lupi-max416.github.io/courses/) · [归档](https://lupi-max416.github.io/archives/) · [订阅](https://lupi-max416.github.io/atom.xml)
 
+[图与网络](https://lupi-max416.github.io/courses/graph-theory/) 的七篇图论笔记保存在 `content/gt-*.md`，课程标识为 `graph-theory`，按 `order` 排列。每篇对应的图示放在 `assets/art/`，文件名与 `slug` 一致。
+
 这是一个可以独立打开的静态博客。GitHub Pages 从仓库根目录提供网站。文章、模板与生成结果在同一个分支，不再依赖 Hexo 或 Volantis。字体、头像、背景和公式样式均随站点发布。
 
 ## 新增一篇笔记
@@ -31,7 +33,7 @@ $$
 ```
 
 - `date` 请填实际发布日期。`slug` 用唯一的小写英文、数字和连字符，发布后保持不变。
-- `course` 可选 `linear-algebra`（线性代数）、`data-structures`（数据结构）或 `journal`（随笔）。`order` 控制课程内的先后顺序。
+- `course` 可选 `linear-algebra`（线性代数）、`graph-theory`（图与网络）、`data-structures`（数据结构）或 `journal`（随笔）。`order` 控制课程内的先后顺序。
 - 新课程在 `tools/site.mjs` 注册，参考现有课程。`cover` 默认使用课程配图，可指定 `assets/art/` 下不带扩展名的 SVG 文件名。
 - 用二级或三级标题生成文内目录。代码块标记语言，例如 `python`、`cpp`。图片放在 `assets/` 下，普通笔记中可写 `![说明](../../assets/example.webp)`。
 - 四篇入门示范笔记保留了 `sample: true`，由 AI 辅助编写。个人新作不必写这个字段。草稿请保存在公开仓库之外。

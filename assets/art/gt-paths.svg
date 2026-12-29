@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img">
+  <title>沿 1、2、3、6、5、4 回到 1，虚线为未用的线路</title>
+  <defs>
+    <linearGradient id="paper" x2=".92" y2="1">
+      <stop stop-color="#e9f9ff"/><stop offset="1" stop-color="#cfe5fc"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M10 8v4m-2-2h4" stroke="#2157b3" stroke-width="1" opacity=".15"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="260" fill="url(#paper)"/>
+  <rect width="400" height="260" fill="url(#grid)"/>
+  <g fill="none" stroke="#2157b3" opacity=".25">
+    <circle cx="200" cy="130" r="116" stroke-dasharray="3 6"/>
+    <path d="M40 130h24m272 0h24m-12-12v24M52 118v24" stroke-width="2"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M296 70L104 190 M104 70L200 190 M200 70L296 190" stroke="#98a5be" stroke-width="3" stroke-dasharray="6 6" opacity="1"/>
+    <path d="M104 70L200 70 M200 70L296 70 M104 190L200 190 M200 190L296 190" stroke="white" stroke-width="9" opacity=".85"/>
+    <path d="M104 70L200 70 M200 70L296 70 M104 190L200 190 M200 190L296 190" stroke="#2157b3" stroke-width="5" opacity="1"/>
+    <path d="M296 70L296 190 M104 190L104 70" stroke="white" stroke-width="10" opacity=".85"/>
+    <path d="M296 70L296 190 M104 190L104 70" stroke="#b64c13" stroke-width="6" opacity="1"/>
+  </g>
+  <g fill="white" font-family="system-ui, sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <g transform="translate(104 70)">
+      <circle cy="3" r="19" fill="#b64c13" opacity=".22"/>
+      <circle r="17" fill="#b64c13" stroke="white" stroke-width="2.5"/>
+      <text y="6">1</text>
+    </g>
+    <g transform="translate(200 70)">
+      <circle cy="3" r="19" fill="#2157b3" opacity=".22"/>
+      <circle r="17" fill="#2157b3" stroke="white" stroke-width="2.5"/>
+      <text y="6">2</text>
+    </g>
+    <g transform="translate(296 70)">
+      <circle cy="3" r="19" fill="#b64c13" opacity=".22"/>
+      <circle r="17" fill="#b64c13" stroke="white" stroke-width="2.5"/>
+      <text y="6">3</text>
+    </g>
+    <g transform="translate(104 190)">
+      <circle cy="3" r="19" fill="#b64c13" opacity=".22"/>
+      <circle r="17" fill="#b64c13" stroke="white" stroke-width="2.5"/>
+      <text y="6">4</text>
+    </g>
+    <g transform="translate(200 190)">
+      <circle cy="3" r="19" fill="#2157b3" opacity=".22"/>
+      <circle r="17" fill="#2157b3" stroke="white" stroke-width="2.5"/>
+      <text y="6">5</text>
+    </g>
+    <g transform="translate(296 190)">
+      <circle cy="3" r="19" fill="#b64c13" opacity=".22"/>
+      <circle r="17" fill="#b64c13" stroke="white" stroke-width="2.5"/>
+      <text y="6">6</text>
+    </g>
+  </g>
+</svg>

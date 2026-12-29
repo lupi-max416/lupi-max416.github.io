@@ -47,7 +47,7 @@ export const posts=fs.readdirSync('content').filter(f=>f.endsWith('.md')).sort()
  const cover=p.cover||(fs.existsSync('assets/art/'+p.slug+'.svg')?p.slug:c.cover);
  if(!/^[a-z0-9-]+$/.test(cover))throw Error('无效插图名');
  return [{...p,body,html,url,toc,minutes,cover,c}];
-}).sort((a,b)=>b.date.localeCompare(a.date));
+}).sort((a,b)=>b.date.localeCompare(a.date)||Number(!!a.sample)-Number(!!b.sample));
 if(uniq(posts.map(p=>p.slug)).length!==posts.length)throw Error('文章 slug 重复');
 export const byCourse=id=>posts.filter(p=>p.course===id).sort((a,b)=>(a.order??999)-(b.order??999));
 const index=posts.map(p=>({title:p.title,course:p.c.label,field:p.c.field,url:p.url,summary:p.summary,tags:p.tags,body:p.body}));

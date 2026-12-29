@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img">
+  <title>五人与五人分两组，只打组间比赛，共有二十五条边</title>
+  <defs>
+    <linearGradient id="paper" x2=".92" y2="1">
+      <stop stop-color="#fff8ed"/><stop offset="1" stop-color="#fce0ca"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M10 8v4m-2-2h4" stroke="#b64c13" stroke-width="1" opacity=".15"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="260" fill="url(#paper)"/>
+  <rect width="400" height="260" fill="url(#grid)"/>
+  <g fill="none" stroke="#b64c13" opacity=".25">
+    <circle cx="200" cy="130" r="116" stroke-dasharray="3 6"/>
+    <path d="M40 130h24m272 0h24m-12-12v24M52 118v24" stroke-width="2"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M108 42L292 42 M108 42L292 86 M108 42L292 130 M108 42L292 174 M108 42L292 218 M108 86L292 42 M108 86L292 86 M108 86L292 130 M108 86L292 174 M108 86L292 218 M108 130L292 42 M108 130L292 86 M108 130L292 130 M108 130L292 174 M108 130L292 218 M108 174L292 42 M108 174L292 86 M108 174L292 130 M108 174L292 174 M108 174L292 218 M108 218L292 42 M108 218L292 86 M108 218L292 130 M108 218L292 174 M108 218L292 218" stroke="#214566" stroke-width="2.25" opacity=".66"/>
+  </g>
+  <g fill="white" font-family="system-ui, sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <g transform="translate(108 42)">
+      <circle cy="3" r="13" fill="#b64c13" opacity=".22"/>
+      <circle r="11" fill="#b64c13" stroke="white" stroke-width="2.5"/>
+      <circle r="3.5"/>
+    </g>
+    <g transform="translate(108 86)">
+      <circle cy="3" r="13" fill="#b64c13" opacity=".22"/>
+      <circle r="11" fill="#b64c13" stroke="white" stroke-width="2.5"/>
+      <circle r="3.5"/>
+    </g>
+    <g transform="translate(108 130)">
+      <circle cy="3" r="13" fill="#b64c13" opacity=".22"/>
+      <circle r="11" fill="#b64c13" stroke="white" stroke-width="2.5"/>
+      <circle r="3.5"/>
+    </g>
+    <g transform="translate(108 174)">
+      <circle cy="3" r="13" fill="#b64c13" opacity=".22"/>
+      <circle r="11" fill="#b64c13" stroke="white" stroke-width="2.5"/>
+      <circle r="3.5"/>
+    </g>
+    <g transform="translate(108 218)">
+      <circle cy="3" r="13" fill="#b64c13" opacity=".22"/>
+      <circle r="11" fill="#b64c13" stroke="white" stroke-width="2.5"/>
+      <circle r="3.5"/>
+    </g>
+    <g transform="translate(292 42)">
+      <circle cy="3" r="13" fill="#057970" opacity=".22"/>
+      <circle r="11" fill="#057970" stroke="white" stroke-width="2.5"/>
+      <circle r="3.5"/>
+    </g>
+    <g transform="translate(292 86)">
+      <circle cy="3" r="13" fill="#057970" opacity=".22"/>
+      <circle r="11" fill="#057970" stroke="white" stroke-width="2.5"/>
+      <circle r="3.5"/>
+    </g>
+    <g transform="translate(292 130)">
+      <circle cy="3" r="13" fill="#057970" opacity=".22"/>
+      <circle r="11" fill="#057970" stroke="white" stroke-width="2.5"/>
+      <circle r="3.5"/>
+    </g>
+    <g transform="translate(292 174)">
+      <circle cy="3" r="13" fill="#057970" opacity=".22"/>
+      <circle r="11" fill="#057970" stroke="white" stroke-width="2.5"/>
+      <circle r="3.5"/>
+    </g>
+    <g transform="translate(292 218)">
+      <circle cy="3" r="13" fill="#057970" opacity=".22"/>
+      <circle r="11" fill="#057970" stroke="white" stroke-width="2.5"/>
+      <circle r="3.5"/>
+    </g>
+  </g>
+</svg>

@@ -109,6 +109,7 @@ body.immersive{overflow:hidden}
 .meta span{gap:5px}.meta svg.lucide{width:14px}
 .blue{--tint:var(--soft);--color:var(--spot)}
 .mint{--tint:light-dark(#def7f3,#163f46);--color:light-dark(#127b71,#74dfcd)}
+.apricot{--tint:light-dark(#ffefdc,#462d20);--color:light-dark(#994416,#ffc698)}
 .lilac{--tint:light-dark(#f2ebff,#392d56);--color:light-dark(#8258b7,#cfafff)}
 .category,.tile{background:var(--tint);color:var(--color)}
 .category{display:inline-flex;align-items:center;font-size:12px;font-weight:700;padding:3px 10px;border-radius:7px;white-space:nowrap}
@@ -175,6 +176,7 @@ body.immersive{overflow:hidden}
 .prose p,.prose table,.formula,.codebox{margin:1.1em 0}
 .prose a:hover,.about-info a:hover{text-decoration:underline}
 .prose img{height:auto;border-radius:12px}
+.prose img[src*="/assets/art/gt-"]{margin-inline:auto}
 .prose blockquote{margin:20px 0;background:var(--wash);padding:4px 24px;border-left:4px solid var(--spot)}
 .prose :not(pre)>code{color:var(--spot);background:var(--soft);padding:2px 6px;border-radius:5px;font-size:.9em}
 .prose table{border-collapse:collapse;display:block;width:max-content;max-width:100%;overflow-x:auto;font-size:.94em}
