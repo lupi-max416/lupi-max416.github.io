@@ -2,7 +2,7 @@
 
 [博客首页](https://lupi-max416.github.io/) · [课程](https://lupi-max416.github.io/courses/) · [归档](https://lupi-max416.github.io/archives/) · [订阅](https://lupi-max416.github.io/atom.xml)
 
-[图与网络](https://lupi-max416.github.io/courses/graph-theory/) 的七篇图论笔记保存在 `content/gt-*.md`，课程标识为 `graph-theory`，按 `order` 排列。每篇对应的图示放在 `assets/art/`，文件名与 `slug` 一致。
+[图与网络](https://lupi-max416.github.io/courses/graph-theory/) 按课堂顺序分为 15 讲。讲义在 `content/gt-*.md`，课程标识为 `graph-theory`，`order` 是讲次。每讲配图放在 `assets/art/`，文件名与 `slug` 一致。原有七篇的链接沿用到对应讲次，跨讲内容在正文互相引用。
 
 这是一个可以独立打开的静态博客。GitHub Pages 从仓库根目录提供网站。文章、模板与生成结果在同一个分支，不再依赖 Hexo 或 Volantis。字体、头像、背景和公式样式均随站点发布。
 

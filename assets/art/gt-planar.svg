@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img">
+  <title>中心点的五位邻居沿顺时针依次编号，分用五种颜色</title>
+  <defs>
+    <linearGradient id="paper" x2=".92" y2="1">
+      <stop stop-color="#f0f7ff"/><stop offset="1" stop-color="#cee3f9"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M10 8v4m-2-2h4" stroke="#2157b3" stroke-width="1" opacity=".15"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="260" fill="url(#paper)"/>
+  <rect width="400" height="260" fill="url(#grid)"/>
+  <g fill="none" stroke="#2157b3" opacity=".25">
+    <circle cx="200" cy="130" r="116" stroke-dasharray="3 6"/>
+    <path d="M40 130h24m272 0h24m-12-12v24M52 118v24" stroke-width="2"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 135L200 39 M200 135L291 105 M200 135L256 213 M200 135L144 213 M200 135L109 105" stroke="white" stroke-width="8" opacity=".85"/>
+    <path d="M200 135L200 39 M200 135L291 105 M200 135L256 213 M200 135L144 213 M200 135L109 105" stroke="#214566" stroke-width="4" opacity="1"/>
+  </g>
+  <g fill="white" font-family="system-ui, sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <g transform="translate(200 39)">
+      <circle cy="3" r="19" fill="#bc3f35" opacity=".22"/>
+      <circle r="17" fill="#bc3f35" stroke="white" stroke-width="2.5"/>
+      <text y="6">1</text>
+    </g>
+    <g transform="translate(291 105)">
+      <circle cy="3" r="19" fill="#b64c13" opacity=".22"/>
+      <circle r="17" fill="#b64c13" stroke="white" stroke-width="2.5"/>
+      <text y="6">2</text>
+    </g>
+    <g transform="translate(256 213)">
+      <circle cy="3" r="19" fill="#057970" opacity=".22"/>
+      <circle r="17" fill="#057970" stroke="white" stroke-width="2.5"/>
+      <text y="6">3</text>
+    </g>
+    <g transform="translate(144 213)">
+      <circle cy="3" r="19" fill="#2157b3" opacity=".22"/>
+      <circle r="17" fill="#2157b3" stroke="white" stroke-width="2.5"/>
+      <text y="6">4</text>
+    </g>
+    <g transform="translate(109 105)">
+      <circle cy="3" r="19" fill="#6741aa" opacity=".22"/>
+      <circle r="17" fill="#6741aa" stroke="white" stroke-width="2.5"/>
+      <text y="6">5</text>
+    </g>
+    <g transform="translate(200 135)">
+      <circle cy="3" r="19" fill="#214566" opacity=".22"/>
+      <circle r="17" fill="#214566" stroke="white" stroke-width="2.5"/>
+      <text y="6">v</text>
+    </g>
+  </g>
+</svg>

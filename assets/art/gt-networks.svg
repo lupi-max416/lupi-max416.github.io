@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img">
+  <title>七条弧容量均为 1，橙色路径从 s 经 a、c 到达 t</title>
+  <defs>
+    <linearGradient id="paper" x2=".92" y2="1">
+      <stop stop-color="#e7f5ff"/><stop offset="1" stop-color="#cfdef4"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M10 8v4m-2-2h4" stroke="#2157b3" stroke-width="1" opacity=".15"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="260" fill="url(#paper)"/>
+  <rect width="400" height="260" fill="url(#grid)"/>
+  <g fill="none" stroke="#2157b3" opacity=".25">
+    <circle cx="200" cy="130" r="116" stroke-dasharray="3 6"/>
+    <path d="M40 130h24m272 0h24m-12-12v24M52 118v24" stroke-width="2"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 130L145 196 M145 196L255 196 M145 64L255 64 M255 64L354 130" stroke="white" stroke-width="8" opacity=".85"/>
+    <path d="M46 130L145 196 M145 196L255 196 M145 64L255 64 M255 64L354 130" stroke="#2157b3" stroke-width="4" opacity="1"/>
+    <path d="M46 130L145 64 M145 64L255 196 M255 196L354 130" stroke="white" stroke-width="9" opacity=".85"/>
+    <path d="M46 130L145 64 M145 64L255 196 M255 196L354 130" stroke="#b64c13" stroke-width="5" opacity="1"/>
+  </g>
+    <path d="M-8 -7L8 0L-8 7Z" fill="#2157b3" transform="translate(109.36 172.24) rotate(33.69)"/>
+    <path d="M-8 -7L8 0L-8 7Z" fill="#2157b3" transform="translate(215.40 196.00) rotate(0.00)"/>
+    <path d="M-8 -7L8 0L-8 7Z" fill="#2157b3" transform="translate(215.40 64.00) rotate(0.00)"/>
+    <path d="M-8 -7L8 0L-8 7Z" fill="#2157b3" transform="translate(318.36 106.24) rotate(33.69)"/>
+    <path d="M-8 -7L8 0L-8 7Z" fill="#b64c13" transform="translate(109.36 87.76) rotate(-33.69)"/>
+    <path d="M-8 -7L8 0L-8 7Z" fill="#b64c13" transform="translate(215.40 148.48) rotate(50.19)"/>
+    <path d="M-8 -7L8 0L-8 7Z" fill="#b64c13" transform="translate(318.36 153.76) rotate(-33.69)"/>
+  <g fill="white" font-family="system-ui, sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <g transform="translate(46 130)">
+      <circle cy="3" r="19" fill="#057970" opacity=".22"/>
+      <circle r="17" fill="#057970" stroke="white" stroke-width="2.5"/>
+      <text y="6">s</text>
+    </g>
+    <g transform="translate(145 64)">
+      <circle cy="3" r="19" fill="#214566" opacity=".22"/>
+      <circle r="17" fill="#214566" stroke="white" stroke-width="2.5"/>
+      <text y="6">a</text>
+    </g>
+    <g transform="translate(145 196)">
+      <circle cy="3" r="19" fill="#214566" opacity=".22"/>
+      <circle r="17" fill="#214566" stroke="white" stroke-width="2.5"/>
+      <text y="6">b</text>
+    </g>
+    <g transform="translate(255 196)">
+      <circle cy="3" r="19" fill="#214566" opacity=".22"/>
+      <circle r="17" fill="#214566" stroke="white" stroke-width="2.5"/>
+      <text y="6">c</text>
+    </g>
+    <g transform="translate(255 64)">
+      <circle cy="3" r="19" fill="#214566" opacity=".22"/>
+      <circle r="17" fill="#214566" stroke="white" stroke-width="2.5"/>
+      <text y="6">d</text>
+    </g>
+    <g transform="translate(354 130)">
+      <circle cy="3" r="19" fill="#b64c13" opacity=".22"/>
+      <circle r="17" fill="#b64c13" stroke="white" stroke-width="2.5"/>
+      <text y="6">t</text>
+    </g>
+  </g>
+</svg>

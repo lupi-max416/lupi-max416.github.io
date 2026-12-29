@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img">
+  <title>二正则二部图分解为两组完美匹配</title>
+  <defs>
+    <linearGradient id="paper" x2=".92" y2="1">
+      <stop stop-color="#f7f6ff"/><stop offset="1" stop-color="#dddcfa"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M10 8v4m-2-2h4" stroke="#6741aa" stroke-width="1" opacity=".15"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="260" fill="url(#paper)"/>
+  <rect width="400" height="260" fill="url(#grid)"/>
+  <g fill="none" stroke="#6741aa" opacity=".25">
+    <circle cx="200" cy="130" r="116" stroke-dasharray="3 6"/>
+    <path d="M40 130h24m272 0h24m-12-12v24M52 118v24" stroke-width="2"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M115 50L285 130 M115 130L285 210 M115 210L285 50" stroke="white" stroke-width="8" opacity=".85"/>
+    <path d="M115 50L285 130 M115 130L285 210 M115 210L285 50" stroke="#6741aa" stroke-width="4" stroke-dasharray="6 7" opacity="1"/>
+    <path d="M115 50L285 50 M115 130L285 130 M115 210L285 210" stroke="white" stroke-width="9" opacity=".85"/>
+    <path d="M115 50L285 50 M115 130L285 130 M115 210L285 210" stroke="#2157b3" stroke-width="5" opacity="1"/>
+  </g>
+  <g fill="white" font-family="system-ui, sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <g transform="translate(115 50)">
+      <circle cy="3" r="19" fill="#6741aa" opacity=".22"/>
+      <circle r="17" fill="#6741aa" stroke="white" stroke-width="2.5"/>
+      <text y="6">a</text>
+    </g>
+    <g transform="translate(115 130)">
+      <circle cy="3" r="19" fill="#6741aa" opacity=".22"/>
+      <circle r="17" fill="#6741aa" stroke="white" stroke-width="2.5"/>
+      <text y="6">b</text>
+    </g>
+    <g transform="translate(115 210)">
+      <circle cy="3" r="19" fill="#6741aa" opacity=".22"/>
+      <circle r="17" fill="#6741aa" stroke="white" stroke-width="2.5"/>
+      <text y="6">c</text>
+    </g>
+    <g transform="translate(285 50)">
+      <circle cy="3" r="19" fill="#2157b3" opacity=".22"/>
+      <circle r="17" fill="#2157b3" stroke="white" stroke-width="2.5"/>
+      <text y="6">1</text>
+    </g>
+    <g transform="translate(285 130)">
+      <circle cy="3" r="19" fill="#2157b3" opacity=".22"/>
+      <circle r="17" fill="#2157b3" stroke="white" stroke-width="2.5"/>
+      <text y="6">2</text>
+    </g>
+    <g transform="translate(285 210)">
+      <circle cy="3" r="19" fill="#2157b3" opacity=".22"/>
+      <circle r="17" fill="#2157b3" stroke="white" stroke-width="2.5"/>
+      <text y="6">3</text>
+    </g>
+  </g>
+</svg>

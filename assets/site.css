@@ -142,6 +142,13 @@ body.immersive{overflow:hidden}
 .syllabus p{margin:18px 0 24px}
 .chapter{gap:14px;padding:16px 0;font-weight:700}
 .chapter:last-child{padding-bottom:0}
+.lecture-series{grid-column:1/-1;order:1}
+.lecture-chapters{columns:2;column-gap:36px}
+.lecture-chapters .chapter{break-inside:avoid}
+.lecture-jump{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:6px;margin:-8px 0 26px}
+.lecture-jump a{background:var(--paper);color:var(--spot);border:1px solid var(--line);border-radius:10px;text-align:center;line-height:40px;font-size:15px;font-variant-numeric:tabular-nums;font-weight:700}
+.lecture-jump a:hover,.lecture-jump a:focus-visible{background:var(--soft);border-color:var(--spot)}
+@media(max-width:810px){.lecture-jump{grid-template-columns:repeat(5,1fr)}.lecture-chapters{columns:1}}
 .back,.social a,.about-info a,.prose a,.notfound a{color:var(--spot)}
 .back,.social a,footer a{gap:7px;width:fit-content;font-size:14px}
 .archive{padding:22px 32px;margin-bottom:24px}
@@ -182,6 +189,11 @@ body.immersive{overflow:hidden}
 .prose table{border-collapse:collapse;display:block;width:max-content;max-width:100%;overflow-x:auto;font-size:.94em}
 .prose th,.prose td{border:1px solid var(--line);padding:7px 14px;white-space:nowrap}
 .prose th{background:var(--wash)}
+.lecture-entry h1,.lecture-entry h2,.post-card:has(img[src*="/art/gt-"]) h3{text-wrap:balance}
+@media(max-width:520px){
+ .lecture-entry .prose table{display:table;width:100%}
+ .lecture-entry .prose th,.lecture-entry .prose td{white-space:normal;padding:6px 8px}
+}
 .prose .katex{font-size:1.08em}
 .prose .katex-display{margin:0}.formula{overflow-x:auto;padding:12px 0}
 .formula .katex-display>.katex{min-width:max-content}

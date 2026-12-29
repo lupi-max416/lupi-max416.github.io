@@ -6,8 +6,9 @@ export const site = {
   courses: {
     'linear-algebra': { label: '线性代数', field: '数学', icon: 'sigma', tone: 'blue', cover: 'composition',
       description: '从具体的点和图出发，理解矩阵与线性变换。' },
-    'graph-theory': { label: '图与网络', field: '数学', icon: 'waypoints', tone: 'apricot', cover: 'gt-trees',
-      description: '七篇图论笔记，从一条最长路出发，学习染色、极值与计数，再用匹配、流和 Ramsey 理论解决存在性问题。' },
+    'graph-theory': { label: '图与网络', field: '数学', icon: 'waypoints', tone: 'apricot', cover: 'gt-basics',
+      description: '按课堂讲授顺序整理的 15 讲图论笔记。从最长路到图 Ramsey 数，同一个问题在不同课上会有不同的证明。',
+      lectures: true },
     'data-structures': { label: '数据结构', field: '计算机', icon: 'network', tone: 'mint', cover: 'graph',
       description: '画一张图，跑一段代码，看看数据如何组织、算法如何工作。' },
     journal: { label: '随笔', field: '随笔', icon: 'feather', tone: 'lilac', cover: 'window', journal: true }
